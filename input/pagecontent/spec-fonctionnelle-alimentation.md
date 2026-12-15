@@ -40,6 +40,7 @@ Une BAL PER est attachée à l'identité d'un professionnel de santé, identifi�
 | Type de BAL | 1..1 | Type de la BAL (`PER`), porté par l'extension `as-ext-mailbox-mss-metadata.extension:type` (TRE-R257-TypeBAL) |
 | Liste rouge | 0..1 | `true` : la BAL ne doit pas être publiée |
 | BAL préférentielle | 0..1 | Rang de priorité de la BAL parmi celles du porteur (`ContactPoint.rank`, 1 = priorité la plus haute) |
+| Usage | 0..1 | Usage de la BAL (`ContactPoint.use`) : `work` recommandé pour une BAL active, voir [Usage de ContactPoint.use](spec-technique-intro.html#usage-de-contactpointuse) |
 | Description | 0..1 | Description fonctionnelle de la BAL |
 
 ---
@@ -57,6 +58,7 @@ Une BAL ORG est rattachée à une structure de santé (entité juridique ou enti
 | Type de BAL | 1..1 | Type de la BAL (`ORG`), porté par l'extension `as-ext-mailbox-mss-metadata.extension:type` (TRE-R257-TypeBAL) |
 | Liste rouge | 0..1 | `true` : la BAL ne doit pas être publiée |
 | BAL préférentielle | 0..1 | Rang de priorité de la BAL parmi celles du porteur (`ContactPoint.rank`, 1 = priorité la plus haute) |
+| Usage | 0..1 | Usage de la BAL (`ContactPoint.use`) : `work` recommandé pour une BAL active, voir [Usage de ContactPoint.use](spec-technique-intro.html#usage-de-contactpointuse) |
 | Description | 0..1 | Description fonctionnelle de la BAL |
 | Service de rattachement | 0..1 | Nom et description du service de rattachement |
 | Responsable | 0..1 | Coordonnées de la ou des personnes responsables au niveau opérationnel |
@@ -76,6 +78,7 @@ Une BAL APP est également rattachée à une structure, mais destinée à un usa
 | Type de BAL | 1..1 | Type de la BAL (`APP`), porté par l'extension `as-ext-mailbox-mss-metadata.extension:type` (TRE-R257-TypeBAL) |
 | Liste rouge | 0..1 | `true` : la BAL ne doit pas être publiée |
 | BAL préférentielle | 0..1 | Rang de priorité de la BAL parmi celles du porteur (`ContactPoint.rank`, 1 = priorité la plus haute) |
+| Usage | 0..1 | Usage de la BAL (`ContactPoint.use`) : `work` recommandé pour une BAL active, voir [Usage de ContactPoint.use](spec-technique-intro.html#usage-de-contactpointuse) |
 | Description | 0..1 | Description fonctionnelle de la BAL |
 | Service de rattachement | 0..1 | Nom et description du service de rattachement |
 | Responsable | 0..1 | Coordonnées de la ou des personnes responsables au niveau opérationnel |
@@ -99,6 +102,7 @@ Une BAL CAB est rattachée à un professionnel de santé, mais représente une b
 | Type de BAL | 1..1 | Type de la BAL (`CAB`), porté par l'extension `as-ext-mailbox-mss-metadata.extension:type` (TRE-R257-TypeBAL) |
 | Liste rouge | 0..1 | `true` : la BAL ne doit pas être publiée |
 | BAL préférentielle | 0..1 | Rang de priorité de la BAL parmi celles du porteur (`ContactPoint.rank`, 1 = priorité la plus haute) |
+| Usage | 0..1 | Usage de la BAL (`ContactPoint.use`) : `work` recommandé pour une BAL active, voir [Usage de ContactPoint.use](spec-technique-intro.html#usage-de-contactpointuse) |
 | Description | 0..1 | Description fonctionnelle de la BAL |
 
 ---
