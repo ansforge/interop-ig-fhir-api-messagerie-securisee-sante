@@ -9,6 +9,7 @@ Les BAL MSSanté ne sont pas des ressources FHIR autonomes. Elles sont modélis�
 Chaque `telecom` portant une BAL a obligatoirement :
 
 - `system` = `email`
+- `use` = `work` (recommandé, voir [Usage de ContactPoint.use](#usage-de-contactpointuse))
 - `extension[emailType]` = `MSSANTE` (code issu de `TRE_R256-TypeMessagerie`) — discriminant permettant de distinguer les BAL MSSanté des autres adresses email
 - `extension[as-ext-mailbox-mss-metadata]` — métadonnées de la BAL (type, liste rouge, description, etc.)
 
@@ -17,6 +18,7 @@ Chaque `telecom` portant une BAL a obligatoirement :
 ```json
 {
   "system": "email",
+  "use": "work",
   "value": "prenom.nom@domain.mssante.fr",
   "rank": 1,
   "extension": [
@@ -37,6 +39,19 @@ Chaque `telecom` portant une BAL a obligatoirement :
   ]
 }
 ```
+
+#### Usage de ContactPoint.use
+
+L'élément `ContactPoint.use` (0..1) reste lié au ValueSet standard FHIR R4 [contact-point-use](https://hl7.org/fhir/R4/valueset-contact-point-use.html) : `home | work | temp | old | mobile`. Aucun code n'est ajouté ni retiré. Pour une BAL MSSanté :
+
+| Code | Usage pour une BAL MSSanté |
+|------|----------------------------|
+| `work` | **Recommandé** pour toute BAL MSSanté active (PER, ORG, APP, CAB) : adresse professionnelle. |
+| `old` | BAL qui n'est plus active (`telecom.period.end` renseigné), comme dans l'[IG Annuaire](https://interop.esante.gouv.fr/ig/fhir/annuaire). |
+| `temp` | Non utilisé à ce jour pour les BAL MSSanté. |
+| `home`, `mobile` | Sans objet pour une BAL MSSanté. |
+
+`use` ne sert pas à identifier une BAL MSSanté (rôle de `emailType = MSSANTE`), ni son type PER / ORG / APP / CAB (rôle de `as-ext-mailbox-mss-metadata`), ni sa priorité (rôle de `rank`). Il se modifie comme les autres attributs par FHIR Patch, via le chemin `telecom.where(value = '…').use` ou en remplaçant le `ContactPoint` entier.
 
 #### Emplacement dans chaque ressource porteuse
 
@@ -63,6 +78,7 @@ Le type de BAL (PER / ORG / APP / CAB) est porté par `as-ext-mailbox-mss-metada
   "telecom": [
     {
       "system": "email",
+      "use": "work",
       "value": "jean.dupont@medecin.mssante.fr",
       "rank": 1,
       "extension": [

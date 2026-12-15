@@ -19,6 +19,7 @@ Description: "Exemple fictif de Practitioner portant une BAL MSSanté personnell
 * name[=].family = "DUPONT"
 * name[=].given[0] = "Jean-Marie"
 * telecom[0].system = #email
+* telecom[=].use = #work
 * telecom[=].value = "jean-marie.dupont@infirmier.mssante.fr"
 * telecom[=].extension[0].url = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-mailbox-mss-metadata"
 * telecom[=].extension[=].extension[0].url = "type"
@@ -43,6 +44,7 @@ Description: "Exemple fictif de Practitioner portant une BAL MSSanté personnell
 * name[=].family = "MARTIN"
 * name[=].given[0] = "Sophie"
 * telecom[0].system = #email
+* telecom[=].use = #work
 * telecom[=].value = "sophie.martin@medecin.mssante.fr"
 * telecom[=].extension[0].url = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-mailbox-mss-metadata"
 * telecom[=].extension[=].extension[0].url = "type"
@@ -65,6 +67,7 @@ Description: "Exemple fictif illustrant la réponse avec _elements=identifier,te
 * identifier[=].use = #official
 * identifier[=].value = "810003456789"
 * telecom[0].system = #email
+* telecom[=].use = #work
 * telecom[=].value = "jean-marie.dupont@infirmier.mssante.fr"
 * telecom[=].extension[0].url = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-mailbox-mss-metadata"
 * telecom[=].extension[=].extension[0].url = "type"
@@ -87,6 +90,7 @@ Description: "Exemple fictif illustrant la réponse avec _elements=identifier,te
 * identifier[=].use = #official
 * identifier[=].value = "810007654321"
 * telecom[0].system = #email
+* telecom[=].use = #work
 * telecom[=].value = "sophie.martin@medecin.mssante.fr"
 * telecom[=].extension[0].url = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-mailbox-mss-metadata"
 * telecom[=].extension[=].extension[0].url = "type"

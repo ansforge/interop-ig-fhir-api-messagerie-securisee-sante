@@ -53,6 +53,7 @@ Content-Type: application/fhir+json
         { "name": "path", "valueString": "Practitioner.telecom.where(value = 'prenom.nom@domain.mssante.fr')" },
         { "name": "value", "valueContactPoint": {
           "system": "email",
+          "use": "work",
           "value": "prenom.nom@domain.mssante.fr",
           "extension": [{
             "url": "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-mailbox-mss-metadata",
@@ -112,6 +113,7 @@ Content-Type: application/fhir+json
         { "name": "index", "valueInteger": 0 },
         { "name": "value", "valueContactPoint": {
           "system": "email",
+          "use": "work",
           "value": "prenom.nom@domain.mssante.fr",
           "extension": [{
             "url": "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-mailbox-mss-metadata",
@@ -144,6 +146,7 @@ Content-Type: application/fhir+json
         { "name": "index", "valueInteger": 0 },
         { "name": "value", "valueContactPoint": {
           "system": "email",
+          "use": "work",
           "value": "structure@domain.mssante.fr",
           "extension": [{
             "url": "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-mailbox-mss-metadata",

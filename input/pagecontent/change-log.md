@@ -8,3 +8,4 @@ URL : <https://interop.esante.gouv.fr/ig/fhir/mss/0.1.0>
 * Ajout de la spécification OpenAPI (swagger) de l'API [#3](https://github.com/ansforge/interop-ig-fhir-api-messagerie-securisee-sante/pull/3)
 * Mise à jour du swagger API FHIR MSS avec nouveaux cas d'usages [#7](https://github.com/ansforge/interop-ig-fhir-api-messagerie-securisee-sante/pull/7)
 * Précision que l'index est obligatoire pour l'opération insert (FHIR Patch) [#8](https://github.com/ansforge/interop-ig-fhir-api-messagerie-securisee-sante/pull/8)
+* Définition de l'usage de `ContactPoint.use` pour les BAL MSSanté (`work` recommandé, codes standard conservés)

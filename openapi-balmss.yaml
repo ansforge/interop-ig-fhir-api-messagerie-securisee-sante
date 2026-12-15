@@ -92,6 +92,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -122,6 +123,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -152,6 +154,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -293,6 +296,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -321,6 +325,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -450,6 +455,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: structure@domain.mssante.fr
                             rank: 1
                             extension:
@@ -486,6 +492,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: application@domain.mssante.fr
                             rank: 1
                             extension:
@@ -520,6 +527,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: structure@domain.mssante.fr
                             rank: 1
                             extension:
@@ -672,6 +680,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -702,6 +711,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -732,6 +742,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -882,6 +893,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -910,6 +922,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: prenom.nom@domain.mssante.fr
                             rank: 1
                             extension:
@@ -1053,6 +1066,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: structure@domain.mssante.fr
                             rank: 1
                             extension:
@@ -1089,6 +1103,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: application@domain.mssante.fr
                             rank: 1
                             extension:
@@ -1123,6 +1138,7 @@ paths:
                         - name: value
                           valueContactPoint:
                             system: email
+                            use: work
                             value: structure@domain.mssante.fr
                             rank: 1
                             extension:
