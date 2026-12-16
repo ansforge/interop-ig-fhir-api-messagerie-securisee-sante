@@ -1,0 +1,20 @@
+{
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/mss/ImplementationGuide/ans.fhir.fr.mss",
+  "name" : "MSS",
+  "title" : "API Messagerie Sécurisée de Santé (MSSanté)",
+  "description" : "Implementation Guide décrivant l'API FHIR pour la messagerie sécurisée de santé (MSSanté)",
+  "status" : "active",
+  "package-id" : "ans.fhir.fr.mss",
+  "ig-ver" : "0.1.0",
+  "date" : "Wed, 16 Dec, 2026 16:14:07 +0000",
+  "dateISO8601" : "2026-12-16T16:14:07+00:00",
+  "errs" : 1,
+  "warnings" : 266,
+  "hints" : 16,
+  "broken-links" : 6,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 2426327040
+}

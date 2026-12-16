@@ -1,0 +1,745 @@
+{
+  "date" : "Wed, 16 Dec, 2026 16:14:07 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-ans.fhir.fr.mss.json",
+    "size" : 8923,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 20,
+      "length" : 305
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 21,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 75
+    },
+    {
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 2444
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 17
+    },
+    {
+      "activity" : "generate1",
+      "start" : 25,
+      "length" : 96
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 148
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 42,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-mss-bundle-bal-per-elements.json",
+    "size" : 3703,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 11
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 21,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 851
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 32
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 16
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 25
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 30
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 42,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-mss-bundle-bal-per-full.json",
+    "size" : 3680,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 17
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 27
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 25
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-AsMssServerCapabilityStatement.json",
+    "size" : 4653,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 16
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 21
+    },
+    {
+      "activity" : "validate",
+      "start" : 22,
+      "length" : 35
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 34
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 66
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 42,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mss-practitioner-bal-per-dupont-elements.json",
+    "size" : 1188,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 7
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mss-practitioner-bal-per-dupont.json",
+    "size" : 1180,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 2
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mss-practitioner-bal-per-martin-elements.json",
+    "size" : 1182,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 7
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 18
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 42,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mss-practitioner-bal-per-martin.json",
+    "size" : 1170,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-as-bal-mss-app.json",
+    "size" : 3124,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 20,
+      "length" : 11
+    },
+    {
+      "activity" : "loadInfo",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 52
+    },
+    {
+      "activity" : "validate",
+      "start" : 22,
+      "length" : 131
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 29
+    },
+    {
+      "activity" : "generate2",
+      "start" : 28,
+      "length" : 829
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 142
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 42,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-as-bal-mss-cab.json",
+    "size" : 2245,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 20,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 22,
+      "length" : 37
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 29,
+      "length" : 258
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 46
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 42,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-as-bal-mss-org.json",
+    "size" : 3136,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 20,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 22,
+      "length" : 41
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 24
+    },
+    {
+      "activity" : "generate2",
+      "start" : 29,
+      "length" : 271
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 39
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 42,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-as-bal-mss-per.json",
+    "size" : 2361,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 19,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 20,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 22,
+      "length" : 32
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 26,
+      "length" : 22
+    },
+    {
+      "activity" : "generate2",
+      "start" : 29,
+      "length" : 275
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 32
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 42,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 867,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 2252
+  },
+  {
+    "name" : "/input/data/features.yml",
+    "size" : 194,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/spec-fonctionnelle-alimentation.md",
+    "size" : 5748,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/change-log.md",
+    "size" : 830,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/spec-technique-vue-ensemble.md",
+    "size" : 2533,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/spec-technique-intro.md",
+    "size" : 4343,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 3211,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/spec-technique-flux-consommation.md",
+    "size" : 4971,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 58,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/spec-fonctionnelle-intro.md",
+    "size" : 1341,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/spec-technique-flux-alimentation.md",
+    "size" : 8754,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/ci-sis-logo.png",
+    "size" : 61365,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/anImage.png",
+    "size" : 36288,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240
+  }]
+}
