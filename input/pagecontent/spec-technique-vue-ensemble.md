@@ -2,6 +2,9 @@
 Cette page s'adresse aux développeurs et intégrateurs. Elle décrit l'architecture de l'API MSS.
 </div>
 
+
+Contrainte demandée : avoir deux architectures bien séparée pour MSS et pour l'API FHIR Annuaire Santé
+
 ### Deux endpoints distincts
 
 L'API MSSanté repose sur deux endpoints avec des rôles distincts :
